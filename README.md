@@ -1,4 +1,26 @@
-## Hi there 👋
+# Hi, I'm Maruf 👋
+
+Diploma in Engineering student (Computer Science and Technology) at Feni Government Computer Institute, currently doing my industrial attachment in networking at Tech Elevate.
+
+## 🔧 What I work with
+
+- MikroTik RouterOS
+- BGP routing
+- PPPoE server, NAT, PCQ and queues
+- VLAN and IP addressing
+
+## 🏅 Certifications
+
+- MikroTik Certified Network Associate (MTCNA)
+- MikroTik Certified Routing Engineer (MTCRE)
+
+## 📂 Featured project
+
+**ISP Network Lab (MikroTik):** a two-router lab in VirtualBox with four eBGP sessions, a PPPoE server, NAT and PCQ bandwidth management. *(Repository link coming soon)*
+
+## 📫 Connect with me
+
+[LinkedIn](https://www.linkedin.com/in/mostafezmaruf/)
 
 <!--
 **mostafez-1/mostafez-1** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
